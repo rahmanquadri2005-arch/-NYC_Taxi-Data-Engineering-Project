@@ -1,5 +1,5 @@
 # -NYC_Taxi-Data-Engineering-Project
-End-to-end data engineering pipeline built using Microsoft Azure and Databricks to process NYC Taxi data. The project ingests raw CSV data using Azure Data Factory, transforms it using PySpark in Databricks, and stores it in a layered architecture (Bronze, Silver, Gold) for analytics.
+End-to-end Data Engineering Pipeline built using Microsoft Azure and Databricks to process NYC Taxi data. The project ingests raw CSV data using Azure Data Factory, transforms it using PySpark in Databricks, and stores it in a layered architecture (Bronze, Silver, Gold) for analytics.
 
 ## Project Overview
 This project demonstrates an end-to-end data engineering pipeline built using Microsoft Azure and Databricks. The pipeline processes NYC taxi trip data from raw format to structured analytical data.
@@ -42,5 +42,5 @@ Note: Only a sample dataset is included in this repository.
 - Layered architecture (Bronze, Silver, Gold)
 - Scalable cloud solution
 
-## ⚠️ Note
+## Note
 Sensitive credentials are not included in this repository.
