@@ -4,7 +4,7 @@ End-to-end data engineering pipeline built using Microsoft Azure and Databricks 
 ## Project Overview
 This project demonstrates an end-to-end data engineering pipeline built using Microsoft Azure and Databricks. The pipeline processes NYC taxi trip data from raw format to structured analytical data.
 
-## 🛠️ Tech Stack
+## Tech Stack
 - Microsoft Azure
 - Azure Data Factory
 - Azure Data Lake Storage
@@ -36,7 +36,7 @@ Note: Only a sample dataset is included in this repository.
 3. Execute Databricks notebook
 4. Run SQL queries for analysis
 
-## ✨ Key Features
+## Key Features
 - End-to-end pipeline
 - Data cleaning using PySpark
 - Layered architecture (Bronze, Silver, Gold)
